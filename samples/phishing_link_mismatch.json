@@ -1,0 +1,12 @@
+{
+  "message_id": "sample-phishing-link-mismatch",
+  "subject": "Action required: verify your account",
+  "from_address": "PayPal Security <security@paypal.com>",
+  "reply_to_address": "support@example.ru",
+  "headers": {
+    "Authentication-Results": "mx.google.com; spf=fail dkim=fail dmarc=fail"
+  },
+  "text_body": "Your account will be suspended. Verify your account immediately.",
+  "html_body": "<a href=\"https://paypal-login-secure.example.ru/login\">Verify account</a>",
+  "attachments": []
+}

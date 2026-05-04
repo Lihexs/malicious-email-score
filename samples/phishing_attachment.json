@@ -1,0 +1,17 @@
+{
+  "message_id": "sample-phishing-attachment",
+  "subject": "Invoice attached",
+  "from_address": "Billing <billing@example.com>",
+  "headers": {
+    "Authentication-Results": "mx.google.com; spf=neutral dkim=none dmarc=none"
+  },
+  "text_body": "Please review the attached invoice.",
+  "html_body": "<p>Please review the attached invoice.</p>",
+  "attachments": [
+    {
+      "filename": "invoice.pdf.exe",
+      "mime_type": "application/octet-stream",
+      "size": 12000
+    }
+  ]
+}

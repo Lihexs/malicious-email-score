@@ -1,0 +1,12 @@
+{
+  "message_id": "sample-legitimate",
+  "subject": "Your receipt is ready",
+  "from_address": "Example Store <receipts@example.com>",
+  "reply_to_address": "support@example.com",
+  "headers": {
+    "Authentication-Results": "mx.google.com; spf=pass dkim=pass dmarc=pass"
+  },
+  "text_body": "Thanks for your order. View your receipt at https://www.example.com/orders/123",
+  "html_body": "<a href=\"https://www.example.com/orders/123\">View receipt</a><br><a href=\"https://www.example.com/privacy\">Privacy</a><br><a href=\"https://www.example.com/help\">Help</a>",
+  "attachments": []
+}
